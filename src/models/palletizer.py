@@ -216,7 +216,7 @@ class Palletizer(Generic, EasyResource):  # noqa: F405  (Generic comes from the 
 
         # pack: lay the whole pallet
         if verb == "pack":
-            return await self.pack()
+            return {"placed": await self.pack()}
         # Anything unrouted gets an answer and a log line, never a stack trace.
         self.logger.warning(f"unknown command: {verb}")
         return {"error": f"unknown command: {verb}"}

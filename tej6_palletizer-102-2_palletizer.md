@@ -1,3 +1,5 @@
+# Model tej6:palletizer-102-2:palletizer
+
 Packs boxes from the pick-station onto the pallet in a
 configurable pattern.
 
